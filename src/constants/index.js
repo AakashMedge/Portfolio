@@ -74,55 +74,63 @@ const dockApps = [
   },
 ];
 
-const blogPosts = [
+const caseStudies = [
   {
     id: 1,
-    date: "Sep 2, 2025",
-    title:
-      "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
-    image: "/images/blog1.png",
-    link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+    date: "Case Study 1",
+    title: "Overcoming Data Entry Bottlenecks & API Latency in FinTech",
+    problem: "Traditional finance apps require tedious manual data entry, leading to poor user retention. Furthermore, processing complex financial data queries across a standard database can cause significant latency.",
+    solution: "Integrated the Gemini API for automated optical character recognition (OCR) via receipt scanning. Architected a highly optimized MERN stack backend with custom database indexing, ultimately improving data retrieval and response times by 30%.",
+    techStack: ["MERN Stack", "Gemini API", "Clerk"],
+    image: "/images/AI.png",
+    link: "https://moneymaps.vercel.app/",
   },
   {
     id: 2,
-    date: "Aug 28, 2025",
-    title: "The Ultimate Guide to Mastering Three.js for 3D Development",
-    image: "/images/blog2.png",
-    link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+    date: "Case Study 2",
+    title: "Automating High-Traffic Restaurant Workflows",
+    problem: "During peak hours, restaurants suffer from communication breakdowns between the front-of-house staff, kitchen, and billing—resulting in lost orders and delayed service.",
+    solution: "Engineered a centralized, AI-powered order processing system using Next.js and Node.js. Designed scalable RESTful APIs to handle concurrent status updates in real-time, completely automating the workflow from order placement to final billing.",
+    techStack: ["Next.js", "Node.js", "MongoDB", "Tailwind CSS"],
+    image: "/images/hp.png",
+    link: "https://hotel-pro-eight.vercel.app/",
   },
   {
     id: 3,
-    date: "Aug 15, 2025",
-    title: "The Ultimate Guide to Mastering GSAP Animations",
-    image: "/images/blog3.png",
-    link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+    date: "Case Study 3",
+    title: "Scaling Heavy AI Workloads for Real-Time DNA Analysis",
+    problem: "DNA mutation prediction models (like predicting pathogenicity) are incredibly computationally expensive. Running these on standard CPU servers makes real-time analysis impossible for end-users.",
+    solution: "Migrated the core computational engine to a GPU-accelerated FastAPI backend deployed on Modal GPU. Integrated the Evo2 LLM alongside live ClinVar data to deliver near-instantaneous confidence scoring and visual medical insights.",
+    techStack: ["FastAPI", "Python", "Modal GPU", "Evo2 LLM"],
+    image: "/images/pathoscope.png",
+    link: "#",
   },
 ];
 
 const techStack = [
   {
-    category: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript"],
+    category: "Languages",
+    items: ["Java", "JavaScript", "C#", "Python", "HTML", "CSS"],
   },
   {
-    category: "Mobile",
-    items: ["React Native", "Expo"],
+    category: "Frameworks",
+    items: ["React.js", "Node.js", "Express.js", "Next.js", "FastAPI", "Tailwind CSS"],
   },
   {
-    category: "Styling",
-    items: ["Tailwind CSS", "Sass", "CSS"],
-  },
-  {
-    category: "Backend",
-    items: ["Node.js", "Express", "NestJS", "Hono"],
-  },
-  {
-    category: "Database",
-    items: ["MongoDB", "PostgreSQL"],
+    category: "Databases",
+    items: ["MongoDB", "Supabase", "MySQL", "PostgreSQL"],
   },
   {
     category: "Dev Tools",
-    items: ["Git", "GitHub", "Docker"],
+    items: ["Git", "GitHub", "VS Code"],
+  },
+  {
+    category: "AI & APIs",
+    items: ["API", "LLM", "RESTful APIs"],
+  },
+  {
+    category: "Design Tools",
+    items: ["Figma", "Canva"],
   },
 ];
 
@@ -132,28 +140,28 @@ const socials = [
     text: "Github",
     icon: "/icons/github.svg",
     bg: "#f4656b",
-    link: "https://github.com/JavaScript-Mastery-Pro",
+    link: "https://github.com/AakashMedge/",
   },
   {
     id: 2,
     text: "Platform",
     icon: "/icons/atom.svg",
     bg: "#4bcb63",
-    link: "https://jsmastery.com/",
+    link: "",
   },
   {
     id: 3,
     text: "Twitter/X",
     icon: "/icons/twitter.svg",
     bg: "#ff866b",
-    link: "https://x.com/jsmasterypro",
+    link: "",
   },
   {
     id: 4,
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/company/javascriptmastery/posts/?feedView=all",
+    link: "https://www.linkedin.com/in/aakash-medge",
   },
 ];
 
@@ -188,19 +196,19 @@ const photosLinks = [
 const gallery = [
   {
     id: 1,
-    img: "/images/gal1.png",
+    img: "/images/linkedin.jpg",
   },
   {
     id: 2,
-    img: "/images/gal2.png",
+    img: "/images/hackathon1.jpg",
   },
   {
     id: 3,
-    img: "/images/gal3.png",
+    img: "/images/mbs.jpg",
   },
   {
     id: 4,
-    img: "/images/gal4.png",
+    img: "/images/hackathon.jpg",
   },
 ];
 
@@ -208,7 +216,7 @@ export {
   navLinks,
   navIcons,
   dockApps,
-  blogPosts,
+  caseStudies,
   techStack,
   socials,
   photosLinks,
@@ -225,7 +233,7 @@ const WORK_LOCATION = {
     // ▶ Project 1
     {
       id: 5,
-      name: "Nike Ecommerce Website Application",
+      name: "AI Finance Platform Application",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-5", // icon position inside Finder
@@ -233,35 +241,35 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Nike Project.txt",
+          name: "AI Finance Project.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "The Nike eCommerce website is a sleek and modern platform designed for shopping the latest Nike collections.",
-            "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
-            "Think of it like walking into a flagship Nike store—but right from your phone or laptop.",
-            "It's built with Next.js and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+            "Moneymaps is an AI-driven personal finance application designed for smart budgeting and intelligent tracking.",
+            "Instead of manual entry, it delivers a smooth experience with automatic receipt scanning, smart insights, and seamless tracking powered by the Gemini API.",
+            "Think of it as having a personal financial advisor—right from your phone or laptop.",
+            "Built with a robust MERN stack (React, Node.js, MongoDB) and Clerk for secure authentication, offering lightning-fast performance and optimized data queries.",
           ],
         },
         {
           id: 2,
-          name: "nike.com",
+          name: "Moneymaps.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/fZdTYswuZjU?si=Awjl-pIst9e09_UU",
+          href: "https://moneymaps.vercel.app/",
           position: "top-10 right-20",
         },
         {
           id: 4,
-          name: "nike.png",
+          name: "Moneymaps.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-80",
-          imageUrl: "/images/project-1.png",
+          imageUrl: "/images/AI.png",
         },
         {
           id: 5,
@@ -278,7 +286,7 @@ const WORK_LOCATION = {
     // ▶ Project 2
     {
       id: 6,
-      name: "AI Resume Analyzer",
+      name: "Hotel Pro",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-52 right-80",
@@ -286,35 +294,35 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "AI Resume Analyzer Project.txt",
+          name: "Hotel Pro Project.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 right-10",
           description: [
-            "AI Resume Analyzer is a smart tool that helps you perfect your resume with instant feedback.",
-            "Instead of guessing what recruiters want, you get AI-powered insights on keywords, formatting, and overall impact.",
-            "Think of it like having a career coach—pointing out strengths, fixing weaknesses, and boosting your chances of landing interviews.",
-            "It's built with Next.js and Tailwind, so it runs fast, looks professional, and works seamlessly on any device.",
+            "HotelPro is an AI-powered restaurant management system designed for intelligent order processing and smart workflow automation.",
+            "Instead of manual operations, it streamlines the entire restaurant experience from order placement to final billing.",
+            "Think of it as having an automated digital manager—optimizing operations and preventing communication bottlenecks.",
+            "It's built with Next.js, Node.js, and MongoDB, featuring a Tailwind CSS frontend that delivers a highly responsive, performant user experience.",
           ],
         },
         {
           id: 2,
-          name: "ai-resume-analyzer.com",
+          name: "Hotelpro.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
+          href: "https://hotel-pro-eight.vercel.app/",
           position: "top-20 left-20",
         },
         {
           id: 4,
-          name: "ai-resume-analyzer.png",
+          name: "hotelpro.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 left-80",
-          imageUrl: "/images/project-2.png",
+          imageUrl: "/images/hp.png",
         },
         {
           id: 5,
@@ -331,7 +339,7 @@ const WORK_LOCATION = {
     // ▶ Project 3
     {
       id: 7,
-      name: "Food Delivery App",
+      name: "Pathoscope AI Powered Genetic Mutation Platform",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-80",
@@ -339,35 +347,35 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Food Delivery App Project.txt",
+          name: "AI Powered Genetic Mutation Platform Project.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-            "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-            "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-            "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+            "Pathoscope is a full-stack AI platform designed to predict DNA mutation pathogenicity.",
+            "Instead of relying solely on traditional methods, it leverages the Evo2 LLM with a GPU-accelerated backend for real-time mutation analysis.",
+            "Think of it as having a bioinformatics assistant—providing rapid insights by integrating ClinVar data and offering confidence scoring visualizations.",
+            "It’s built using Next.js, FastAPI, and Python, running on Modal GPU for extremely scalable and performant computational tasks.",
           ],
         },
         {
           id: 2,
-          name: "food-delivery-app.com",
+          name: "Pathoscope.com",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+          href: "",
           position: "top-10 right-20",
         },
         {
           id: 4,
-          name: "food-delivery-app.png",
+          name: "Pathoscope.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-80",
-          imageUrl: "/images/project-3.png",
+          imageUrl: "/images/pathoscope.png",
         },
         {
           id: 5,
@@ -397,7 +405,7 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-10 left-5",
-      imageUrl: "/images/adrian.jpg",
+      imageUrl: "/images/dp4.jpeg",
     },
     {
       id: 2,
@@ -406,16 +414,16 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-28 right-72",
-      imageUrl: "/images/adrian-2.jpg",
+      imageUrl: "/images/dp4.jpeg",
     },
     {
       id: 3,
-      name: "conference-me.png",
+      name: "hackathon-me.jpg",
       icon: "/images/image.png",
       kind: "file",
       fileType: "img",
       position: "top-52 left-80",
-      imageUrl: "/images/adrian-3.jpeg",
+      imageUrl: "/images/hackathon.jpg",
     },
     {
       id: 4,
@@ -425,9 +433,9 @@ const ABOUT_LOCATION = {
       fileType: "txt",
       position: "top-60 left-5",
       subtitle: "Meet the Developer Behind the Code",
-      image: "/images/adrian.jpg",
+      image: "/images/dp4.jpeg",
       description: [
-        "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
+        "Hey! I’m Aakash 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
         "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
         "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
         "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
@@ -445,7 +453,7 @@ const RESUME_LOCATION = {
   children: [
     {
       id: 1,
-      name: "Resume.pdf",
+      name: "AakashResumeFinal.pdf",
       icon: "/images/pdf.png",
       kind: "file",
       fileType: "pdf",

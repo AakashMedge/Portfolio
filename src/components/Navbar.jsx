@@ -1,9 +1,18 @@
+import { useEffect, useState } from "react";
 import dayjs from "dayjs";
 import { navIcons, navLinks } from "#constants";
 import useWindowStore from "#store/window.js";
 
 const Navbar = () => {
   const { openWindow } = useWindowStore();
+  const [time, setTime] = useState(dayjs());
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setTime(dayjs());
+    }, 60000); // update every minute
+    return () => clearInterval(timer);
+  }, []);
 
   return (
     <nav>
@@ -29,7 +38,7 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <time>{dayjs().format("ddd MMM D h:mm A")}</time>
+        <time>{time.format("ddd MMM D h:mm A")}</time>
       </div>
     </nav>
   );

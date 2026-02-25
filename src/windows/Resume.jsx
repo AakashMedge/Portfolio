@@ -15,22 +15,22 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL(
 const Resume = () => {
   return (
     <>
-    <div id='window-header'>
+      <div id='window-header'>
         <WindowControls target="resume" />
-    <h2>Resume.pdf</h2>
+        <h2>AakashResumeFinal.pdf</h2>
 
-    <a href="files/AakashMedgeResume.pdf"
-    download
-    className='cursor-pointer'
-    title='Download resume'
-    >
-    <Download className="icon" />
-    </a>
-    </div>
-    <Document file="files/AakashMedgeResume.pdf" >
+        <a href="/files/AakashResumeFinal.pdf"
+          download
+          className='cursor-pointer'
+          title='Download resume'
+        >
+          <Download className="icon" />
+        </a>
+      </div>
+      <Document file="/files/AakashResumeFinal.pdf" >
         <Page pageNumber={1}
-        renderTextLayer
-        renderAnnotationLayer />
+          renderTextLayer
+          renderAnnotationLayer />
       </Document>
     </>
   )
